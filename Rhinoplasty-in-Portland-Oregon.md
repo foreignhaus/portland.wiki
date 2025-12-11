@@ -1,96 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Rhinoplasty Portland – Nose Surgery by Dr. Portuese & Dr. Shvidler</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    }
-    body {
-      color: #333;
-      line-height: 1.6;
-    }
-    header {
-      background-color: #f8f9fa;
-      padding: 2rem 5%;
-      text-align: center;
-    }
-    header h1 {
-      font-size: 2.2rem;
-      color: #0056b3;
-    }
-    .container {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-    .hero {
-      text-align: center;
-      padding: 2rem 0;
-    }
-    .hero img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 8px;
-      margin: 1.5rem 0;
-    }
-    h2 {
-      color: #0056b3;
-      margin: 1.5rem 0 1rem;
-      font-size: 1.8rem;
-    }
-    h3 {
-      color: #0056b3;
-      margin: 1.2rem 0 0.8rem;
-      font-size: 1.4rem;
-    }
-    p, ul {
-      margin-bottom: 1rem;
-    }
-    ul {
-      padding-left: 1.5rem;
-    }
-    .section {
-      padding: 2rem 0;
-    }
-    .pricing {
-      background-color: #f0f8ff;
-      padding: 2rem 0;
-      margin: 2rem 0;
-      border-radius: 8px;
-    }
-    .price-item {
-      margin: 1rem 0;
-      font-weight: bold;
-    }
-    footer {
-      background-color: #333;
-      color: white;
-      text-align: center;
-      padding: 1.5rem;
-      margin-top: 2rem;
-    }
-    @media (max-width: 768px) {
-      header h1 {
-        font-size: 1.8rem;
-      }
-      h2 {
-        font-size: 1.5rem;
-      }
-    }
-  </style>
-</head>
+[text](url)
 <body>
 
   <header>
     <div class="container">
       <h1>Rhinoplasty Portland – Nose Surgery</h1>
-      <p>If you are considering Rhinoplasty in Portland, Oregon—or revision, ethnic, or male rhinoplasty—contact board-certified facial plastic surgeons Dr. William A. Portuese and Dr. Joseph Shvidler.</p>
+      <p>If you are considering <a href="https://www.rhinoplasty-portland.com/">Rhinoplasty in Portland, Oregon </a>  ``or revision, ethnic, or male rhinoplasty—contact board-certified facial plastic surgeons Dr. William A. Portuese and Dr. Joseph Shvidler.</p>
     </div>
   </header>
 
